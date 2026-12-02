@@ -1,0 +1,3 @@
+# Focusly
+
+Desktop focus planner.
